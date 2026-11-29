@@ -20,7 +20,7 @@ published: true
 ---
 ## Elite surgeons lose complex cases to inferior competitors every day because opaque booking networks rank by auction bids rather than clinical outcomes.
 
-Every hair transplant surgeon reading this has already lost a case they deserved. Not to a better outcome,not to a more experienced hand, but to a competitor with a slicker booking page and a larger retargeting budget. The post-mortem on that loss will never be filed, because no one in this industry admits the system is sorted by ad spend, not by the evidence in your outcomes data. A patient with a genuinely complex case, the kind built for your specific expertise, gets routed to whoever won the auction. Not the best hands.
+Every hair transplant surgeon reading this has already lost a case they deserved. Not to a better outcome, not to a more experienced hand, but to a competitor with a slicker booking page and a larger retargeting budget. The post-mortem on that loss will never be filed, because no one in this industry admits the system is sorted by ad spend, not by the evidence in your outcomes data. A patient with a genuinely complex case, the kind built for your specific expertise, gets routed to whoever won the auction. Not the best hands.
 
 This dynamic creates a profound internal fracture for the practitioner who watches inferior results capture high-value cases. The chart does not lie, but the market ignores it entirely. Opaque broker networks and vanity lead-generation agencies do not rank by surgical precision or subspecialty depth. They rank by who paid the most for placement this month. You hold two truths simultaneously that refuse to reconcile: your clinical record is demonstrably superior, and the market keeps rewarding someone you know is not. That gap does not sharpen ambition. It erodes it slowly and structurally, without a single honest accounting.
 
@@ -30,7 +30,7 @@ Consider the patient who walks into a competing clinic after seeing a targeted v
 
 The loss happens quietly behind closed doors. You review your quarterly audit and see the conversion metrics lagging behind rivals whose technical capabilities fall far short of your own standards. The frustration is not merely financial. It is existential. It stems from a system that treats medical expertise asa commodity to be bought at auction. When opaque broker networks monetize patient acquisition, they decouple the outcome from the operator. The patient becomes a unit of inventory allocated to the highest bidder rather than the most competent surgeon. This misallocation carries grave clinical risks, leaving patients unaware that their chosen clinic prioritized customer acquisition over operative precision.
 
-> You hold two truths simultaneously that refuse to reconcile: your clinical record is demonstrablysuperior, and the market keeps rewarding someone you know is not. That gap does not sharpenambition. It erodes it slowly and structurally.
+> You hold two truths simultaneously that refuse to reconcile: your clinical record is demonstrably superior, and the market keeps rewarding someone you know is not. That gap does not sharpen ambition. It erodes it slowly and structurally.
 
 ### Cognitive Dissonance in Elite Medical Practice
 
@@ -56,7 +56,7 @@ Traditional brokers optimize for volume and conversion speed, treating specializ
 
 **What happens to clinical standards when the market rewards ad spend over outcomes?**
 
-When the market rewards capital allocation over surgical precision, it disincentivizes deep technical masteryand encourages volume-driven clinics to cut corners. This systemic distortion ultimately harms patients whoare misled by marketing polish into choosing inferior operators.
+When the market rewards capital allocation over surgical precision, it disincentivizes deep technical mastery and encourages volume-driven clinics to cut corners. This systemic distortion ultimately harms patients who are misled by marketing polish into choosing inferior operators.
 
 ### A Path Toward Structural Integrity
 
@@ -66,4 +66,4 @@ The only way to resolve the contradiction is to bypass the auction entirely. Air
 
 \-------
 
-**Author bio:** Ian Griggs is the founder of Stickee Story, a lean story and content-strategy practice. He has spent more than two decades turning complex ideas into clear, credible narratives, from writing for broadcast television to developing content strategy for deep-tech companies and leading communications for a global professional standards body.
+**Author bio:** Ian Griggs is a content marketer and the creator of the Stickee Story™ method. He has spent more than a decade turning complex ideas into clear, credible stories, from writing and producing for MTV Networks' Spike TV to managing content marketing at a deep-tech company and leading communications for a global technology alliance.

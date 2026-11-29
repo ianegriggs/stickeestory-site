@@ -19,6 +19,16 @@ document.addEventListener('DOMContentLoaded', function () {
   // Bot filter: record the exact time the form became visible
   var formLoadTime = Date.now();
   if (contactForm && contactConfirm) {
+    var confirmText = document.getElementById('contactConfirmText');
+    function showConfirm() {
+      var picked = contactForm.querySelector('[name="interest"]:checked');
+      if (!confirmText || !picked) { return; }
+      if (picked.value === 'Narrative Kickstart') {
+        confirmText.textContent = 'Thanks for reaching out. I\'ll reply within two business days to get your Narrative Kickstart started.';
+      } else {
+        confirmText.textContent = 'Thanks for reaching out. I\'ll reply within two business days to talk through your project.';
+      }
+    }
     contactForm.addEventListener('submit', function (e) {
       e.preventDefault();
       // Reject submissions completed in under 3 seconds (bot speed)
@@ -35,9 +45,11 @@ document.addEventListener('DOMContentLoaded', function () {
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: encoded.toString()
       }).then(function () {
+        showConfirm();
         contactForm.style.display = 'none';
         contactConfirm.style.display = 'flex';
       }).catch(function () {
+        showConfirm();
         // Even if the network request fails client-side, Netlify's own
         // form handling still runs on submit for progressively-enhanced
         // browsers, so we still show the confirmation.

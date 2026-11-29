@@ -2,10 +2,10 @@
 title: Adobe Celebrates Creativity. But Its Story Has Lost the Plot.
 date: 2026-11-22T15:04:00.000+02:00
 slug: adobe-brand-story-case-study
-category: Case Study
+category: Brand Teardown
 hero_image: /assets/uploads/reframing-adobe_og.jpeg
 seo:
-  meta_title: "Adobe Brand Story Case Study: What Its Narrative Leaves Out"
+  meta_title: "Adobe Brand Teardown: What Its Narrative Leaves Out"
   meta_description: An independent brand strategy analysis of Adobe's
     messaging—and how applying the Peak-End Rule reframes the daily workflow
     struggles creatives face.
@@ -67,6 +67,6 @@ That's the opportunity for Adobe as I see it. Give its audience someone to recog
 
 \-------
 
-**Author bio:** Ian Griggs is the founder of Stickee Story, a lean story and content-strategy practice. He has spent more than two decades turning complex ideas into clear, credible narratives, from writing for broadcast television to developing content strategy for deep-tech companies and leading communications for a global professional standards body.
+**Author bio:** Ian Griggs is a content marketer and the creator of the Stickee Story™ method. He has spent more than a decade turning complex ideas into clear, credible stories, from writing and producing for MTV Networks' Spike TV to managing content marketing at a deep-tech company and leading communications for a global technology alliance.
 
 **About this analysis:** This is an independent analysis based on public information, unaffiliated with or endorsed by Adobe, and offered for illustration only.

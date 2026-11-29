@@ -62,4 +62,4 @@ Buying a home in another country already involves enough uncertainty. The exchan
 
 \-------
 
-**Author bio:** Ian Griggs is the founder of Stickee Story, a lean story and content-strategy practice. He has spent more than two decades turning complex ideas into clear, credible narratives, from writing for broadcast television to developing content strategy for deep-tech companies and leading communications for a global professional standards body.
+**Author bio:** Ian Griggs is a content marketer and the creator of the Stickee Story™ method. He has spent more than a decade turning complex ideas into clear, credible stories, from writing and producing for MTV Networks' Spike TV to managing content marketing at a deep-tech company and leading communications for a global technology alliance.
