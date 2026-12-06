@@ -74,6 +74,12 @@
     .body { font-size: 20px; line-height: 1.65; }
     .card-body { font-size: 16px; }
   }
+  .hero-h { font-size: clamp(28px, 2.9vw, 40px); }
+  .hero-q { font-size: clamp(32px, 4.1vw, 58px); }
+  @media (max-width: 600px) {
+    .hero-h { font-size: clamp(24px, 7.5vw, 31px); }
+    .hero-q { font-size: clamp(26px, 8.3vw, 36px); }
+  }
   .hero-btn { display: block; text-align: center; background: #e3a63a; color: #1d1a2f; padding: 13px 24px; border-radius: 6px; font-weight: 600; font-size: 15px; }
   .hero-btn:hover { background: #edb44c; }
   @media (min-width: 1180px) {
@@ -148,7 +154,7 @@
     <section style="min-height: calc(100vh - 86px); display: flex; flex-direction: column; justify-content: center; padding: 60px 64px; box-sizing: border-box; background: #07070a; position: relative;">
       <div class="hero-grid" style="max-width: 1160px; margin: 0 auto; width: 100%; box-sizing: border-box;">
       <div>
-        <h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(25px, 2.9vw, 40px); line-height: 1.4; letter-spacing: -0.01em;  color: #f2efe9;"><span style="display: block; margin-bottom: 22px; font-size: clamp(32px, 4.1vw, 58px);">Can people repeat<br>what you solve<br>after hearing it&nbsp;once?</span>I'll get you there with a&nbsp;<span style="color: #9277fa;">Stickee&nbsp;Story<span class="tm">™</span>.</span></h1>
+        <h1 class="hero-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.4; letter-spacing: -0.01em;  color: #f2efe9;"><span class="hero-q" style="display: block; margin-bottom: 22px;">Can people repeat<br>what you solve<br>after hearing it&nbsp;once?</span>I'll get you there with a&nbsp;<span style="color: #9277fa;">Stickee&nbsp;Story<span class="tm">™</span>.</span></h1>
       </div>
       <aside class="hero-card">
         <h2>It all starts with the<br>Narrative&nbsp;Blueprint.</h2>
