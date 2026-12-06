@@ -58,6 +58,14 @@
   .foot-link { color: #b7b3ab; font-size: 14px; }
   .foot-link:hover { color: #f2efe9; }
   h1, h2, h3 { text-wrap: balance; }
+  .body { font-size: 16px; line-height: 1.75; color: #d0ccc4; }
+  .card-body { font-size: 14px; line-height: 1.65; color: #d0ccc4; }
+  .faq-q { font-size: 17px; }
+  @media (min-width: 900px) {
+    .body { font-size: 20px; line-height: 1.65; }
+    .card-body { font-size: 16px; }
+    .faq-q { font-size: 22px; }
+  }
   p { text-wrap: pretty; }
 
   /* Filter tabs */
@@ -138,7 +146,7 @@
   .card-desc {
     font-size: 14px;
     line-height: 1.65;
-    color: #b7b3ab;
+    color: #d0ccc4;
     margin: 0 0 20px;
     flex-grow: 1;
   }
@@ -178,6 +186,7 @@
     font-size: 15px;
   }
 
+  @media (min-width: 900px) { .card-desc { font-size: 16px; } .card-title { font-size: 19px; } }
   @media (max-width: 720px) {
     main > section { padding-left: 24px !important; padding-right: 24px !important; }
     .site-footer { padding: 44px 24px !important; }
@@ -227,7 +236,7 @@
     <section style="padding: 110px 64px 60px; background: #07070a;">
       <div style="max-width: 900px; margin: 0 auto; text-align: center;">
         <h1 class="page-h1" style="margin: 0 0 20px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 45px; line-height: 1.4; color: #f2efe9;">Portfolio</h1>
-        <p style="margin: 0 auto; font-size: 18px; line-height: 1.7; color: #d0ccc4; max-width: 520px;">Writing samples, brand teardowns, and Narrative Blueprints that show how I&nbsp;work.</p>
+        <p class="body" style="margin: 0 auto; max-width: 520px;">Writing samples, brand teardowns, and Narrative Blueprints that show how I&nbsp;work.</p>
       </div>
     </section>
 

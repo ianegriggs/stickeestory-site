@@ -68,6 +68,12 @@
   .hero-card { margin-top: 44px; max-width: 420px; background: #121216; border: 1px solid #2a2a30; border-radius: 16px; padding: 24px 24px 22px; box-sizing: border-box; }
   .hero-card h2 { margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; line-height: 1.4; color: #f2efe9; text-wrap: balance; }
   .hero-card p { margin: 0 0 18px; font-size: 14px; line-height: 1.65; color: #d0ccc4; }
+  .body { font-size: 16px; line-height: 1.75; color: #d0ccc4; }
+  .card-body { font-size: 14px; line-height: 1.65; color: #d0ccc4; }
+  @media (min-width: 900px) {
+    .body { font-size: 20px; line-height: 1.65; }
+    .card-body { font-size: 16px; }
+  }
   .hero-btn { display: block; text-align: center; background: #e3a63a; color: #1d1a2f; padding: 13px 24px; border-radius: 6px; font-weight: 600; font-size: 15px; }
   .hero-btn:hover { background: #edb44c; }
   @media (min-width: 1180px) {
@@ -142,10 +148,7 @@
     <section style="min-height: calc(100vh - 86px); display: flex; flex-direction: column; justify-content: center; padding: 60px 64px; box-sizing: border-box; background: #07070a; position: relative;">
       <div class="hero-grid" style="max-width: 1160px; margin: 0 auto; width: 100%; box-sizing: border-box;">
       <div>
-        <h1 style="margin: 0 0 34px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(25px, 2.9vw, 40px); line-height: 1.4; letter-spacing: -0.01em;  color: #f2efe9;"><span style="display: block; margin-bottom: 22px; font-size: clamp(32px, 4.1vw, 58px);">Can people repeat<br>what you solve<br>after hearing it&nbsp;once?</span>I'll get you there with a&nbsp;<span style="color: #9277fa;">Stickee&nbsp;Story<span class="tm">™</span>.</span></h1>
-      <p style="margin: 0 0 12px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .14em; text-transform: uppercase; color: #f2efe9;">What's a Stickee Story<span style="font-size: 9px; letter-spacing: 0; line-height: 0; vertical-align: .6em; margin-left: 1px;">™</span>?</p>
-      <p style="margin: 0 0 calc(34px - 0.41 * clamp(20px, 2.1vw, 30px)); font-size: 22px; line-height: 1.6; color: #e6e2da; max-width: 720px; text-wrap: balance;">The definition of what makes you different, written simple, concrete, and easy to&nbsp;share.</p>
-      <p style="margin: 0 0 28px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(20px, 2.1vw, 30px); line-height: 1.6; color: #f2efe9; max-width: 780px;">An idea people get the first time.<br>And remember to tell someone else.</p>
+        <h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(25px, 2.9vw, 40px); line-height: 1.4; letter-spacing: -0.01em;  color: #f2efe9;"><span style="display: block; margin-bottom: 22px; font-size: clamp(32px, 4.1vw, 58px);">Can people repeat<br>what you solve<br>after hearing it&nbsp;once?</span>I'll get you there with a&nbsp;<span style="color: #9277fa;">Stickee&nbsp;Story<span class="tm">™</span>.</span></h1>
       </div>
       <aside class="hero-card">
         <h2>It all starts with the<br>Narrative&nbsp;Blueprint.</h2>
@@ -155,12 +158,22 @@
       </div>
     </section>
 
+    <!-- WHAT IS A STICKEE STORY -->
+    <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
+      <div class="grid-2" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: start;">
+        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; line-height: 1.4; max-width: 580px; text-wrap: balance; color: #f2efe9;">What's a Stickee&nbsp;Story<span class="tm">™</span>?</h2>
+        <div style="display: flex; flex-direction: column; gap: 22px; max-width: 520px;">
+          <p class="body" style="margin: 0; text-wrap: pretty;">The definition of what makes you different, written simple, concrete, and easy to&nbsp;share. An idea people get the first time. And remember to tell someone&nbsp;else.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- REFRAME / MARKET POSITION -->
     <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
       <div class="grid-2" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: start;">
         <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; line-height: 1.4; max-width: 580px; text-wrap: balance; color: #f2efe9;"><span style="display: block; text-wrap: balance;">Most describe what they do.</span><span style="display: block; text-wrap: balance;">I&nbsp;write the story of what sets you&nbsp;apart.</span></h2>
         <div style="display: flex; flex-direction: column; gap: 18px; max-width: 480px;">
-          <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4;">After more than a decade of explaining complex ideas, from MTV Networks' Spike TV to a global technology alliance, I&nbsp;developed the Stickee Story™ method to help messages get remembered and&nbsp;shared.</p>
+          <p class="body" style="margin: 0; ">After more than a decade of explaining complex ideas, from MTV Networks' Spike TV to a global technology alliance, I&nbsp;developed the Stickee Story™ method to help messages get remembered and&nbsp;shared.</p>
         </div>
       </div>
     </section>
@@ -170,9 +183,9 @@
       <div class="grid-2" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: start;">
         <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 31px; line-height: 1.4; text-wrap: balance; color: #f2efe9;">Three tests every Stickee&nbsp;Story<span class="tm">™</span> has to&nbsp;pass</h3>
         <div>
-          <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4; max-width: 680px;"><span style="color: #f2efe9; font-weight: 600;">Say it.</span> Strangers understand it the first time.</p>
-          <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4; max-width: 680px; margin-top: 12px;"><span style="color: #f2efe9; font-weight: 600;">Repeat it.</span> Everyone who speaks for you can tell it the same&nbsp;way.</p>
-          <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4; max-width: 680px; margin-top: 12px;"><span style="color: #f2efe9; font-weight: 600;">Pass it on.</span> Your customers can retell it to someone&nbsp;else.</p>
+          <p class="body" style="margin: 0;  max-width: 680px;"><span style="color: #f2efe9; font-weight: 600;">Say it.</span> Strangers understand it the first time.</p>
+          <p class="body" style="margin: 0;  max-width: 680px; margin-top: 12px;"><span style="color: #f2efe9; font-weight: 600;">Repeat it.</span> Everyone who speaks for you can tell it the same&nbsp;way.</p>
+          <p class="body" style="margin: 0;  max-width: 680px; margin-top: 12px;"><span style="color: #f2efe9; font-weight: 600;">Pass it on.</span> Your customers can retell it to someone&nbsp;else.</p>
         </div>
       </div>
     </section>
@@ -181,7 +194,7 @@
     <section style="padding: 110px 64px; border-top: 1px solid #2a2a30;">
       <div style="max-width: 780px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 22px;">
         <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(26px, 6.9vw, 36px); line-height: 1.4; text-wrap: balance; color: #f2efe9;">Interchangeable is forgettable.<br><span style="color: #9277fa;">Specific is&nbsp;memorable.</span></h2>
-        <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4; max-width: 600px;">If the same words would fit anyone else, your story isn't doing its job. Every narrative I write starts from what's true about you. None begins with a&nbsp;template.</p>
+        <p class="body" style="margin: 0;  max-width: 600px;">If the same words would fit anyone else, your story isn't doing its job. Every narrative I write starts from what's true about you. None begins with a&nbsp;template.</p>
         <a href="philosophy.html" style="color: #e3a63a; font-weight: 600; font-size: 15px; margin-top: 6px;">Read my philosophy →</a>
       </div>
     </section>
@@ -189,26 +202,26 @@
     <!-- SERVICES OVERVIEW -->
     <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
       <div style="max-width: 1160px; margin: 0 auto;">
-        <div style="margin-bottom: 48px;">
+        <div style="margin-bottom: 64px;">
           <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; color: #f2efe9;">One person. Every&nbsp;step.</h2>
-          <p style="margin: 16px 0 0; font-size: 16px; line-height: 1.75; color: #d0ccc4; max-width: 640px;">You work with me directly, from the first conversation to the final asset, so the idea we agree on is the idea that gets&nbsp;published.</p>
+          <p class="body" style="margin: 16px 0 0;  max-width: 640px;">You work with me directly, from the first conversation to the final asset, so the idea we agree on is the idea that gets&nbsp;published.</p>
         </div>
         <div class="grid-4" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
           <div class="svc-card" style="background: #121216; border: 1px solid #2a2a30; border-radius: 16px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px;">
             <h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #f2efe9;">Your Narrative&nbsp;Blueprint</h3>
-            <p style="margin: 0; font-size: 14px; line-height: 1.65; color: #d0ccc4;">We talk, then I&nbsp;develop your story, simple enough for anyone to&nbsp;repeat, along with the psychology behind&nbsp;it.</p>
+            <p class="card-body" style="margin: 0;">We talk, then I&nbsp;develop your story, simple enough for anyone to&nbsp;repeat, along with the psychology behind&nbsp;it.</p>
           </div>
           <div class="svc-card" style="background: #121216; border: 1px solid #2a2a30; border-radius: 16px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px;">
             <h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #f2efe9;">Content Strategy</h3>
-            <p style="margin: 0; font-size: 14px; line-height: 1.65; color: #d0ccc4;">A plan to get the story heard, told consistently by your team, and retold by others, with the channels and sequence mapped&nbsp;out.</p>
+            <p class="card-body" style="margin: 0;">A plan to get the story heard, told consistently by your team, and retold by others, with the channels and sequence mapped&nbsp;out.</p>
           </div>
           <div class="svc-card" style="background: #121216; border: 1px solid #2a2a30; border-radius: 16px; padding: 32px 26px; display: flex; flex-direction: column; gap: 14px;">
             <h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #f2efe9;">Asset Creation with <span style="color: #e3a63a; white-space: nowrap;">No&nbsp;AI&#8209;slop</span></h3>
-            <p style="margin: 0; font-size: 14px; line-height: 1.65; color: #d0ccc4;">Production-ready content delivered without the wait or anything lost in a&nbsp;handoff.</p>
+            <p class="card-body" style="margin: 0;">Production-ready content delivered without the wait or anything lost in a&nbsp;handoff.</p>
           </div>
         </div>
         <div style="margin-top: 64px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;">
-          <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4; max-width: 640px;">Not ready for a full campaign? I bring the same approach to a single article, ad, script, or post. <a href="contact.html" style="color: #e3a63a; font-weight: 600;">Tell me what you need written.</a></p>
+          <p class="body" style="margin: 0;  max-width: 640px;">Not ready for a full campaign? I bring the same approach to a single article, ad, script, or post. <a href="contact.html" style="color: #e3a63a; font-weight: 600;">Tell me what you need written.</a></p>
           <a href="services.html" style="color: #e3a63a; font-weight: 600; font-size: 16px;">All services →</a>
         </div>
       </div>
@@ -220,16 +233,16 @@
         <div>
           
           <h2 style="margin: 0 0 20px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 31px; line-height: 1.4; color: #f2efe9;">Written for people, or structured for the new way they&nbsp;search.</h2>
-          <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #d0ccc4;">Any asset can be shaped for how it's actually going to be found and read. Your&nbsp;call.</p>
+          <p class="body" style="margin: 0; ">Any asset can be shaped for how it's actually going to be found and read. Your&nbsp;call.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 16px;">
           <div style="padding: 22px 0; border-top: 1px solid #2a2a30;">
             <div style="font-size: 15px; font-weight: 600; color: #e3a63a; margin-bottom: 8px;">For humans</div>
-            <div style="font-size: 15px; color: #b7b3ab; line-height: 1.65;">Aimed at how a person reads, feels, and remembers.</div>
+            <div class="card-body">Aimed at how a person reads, feels, and remembers.</div>
           </div>
           <div style="padding: 22px 0; border-top: 1px solid #2a2a30;">
             <div style="font-size: 15px; font-weight: 600; color: #e3a63a; margin-bottom: 8px;">For answer engines</div>
-            <div style="font-size: 15px; color: #b7b3ab; line-height: 1.65;">Organized for how ChatGPT, Google AI Overviews, and Perplexity surface and cite content.</div>
+            <div class="card-body">Organized for how ChatGPT, Google AI Overviews, and Perplexity surface and cite content.</div>
           </div>
         </div>
       </div>
