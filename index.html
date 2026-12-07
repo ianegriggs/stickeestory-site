@@ -76,6 +76,7 @@
   }
   .hero-h { font-size: clamp(28px, 2.9vw, 40px); }
   .dbr { display: none; }
+  .hero-a { text-wrap: wrap; }
   .mbr { display: none; }
   @media (max-width: 520px) { .mbr { display: inline; } }
   .dbr2 { display: none; }
@@ -83,8 +84,9 @@
   @media (min-width: 1280px) { .dbr2 { display: inline; } }
   .hero-q { font-size: clamp(32px, 3.9vw, 56px); line-height: 1.4; margin-bottom: clamp(22px, 2.8vw, 40px); }
   @media (max-width: 600px) {
-    .hero-h { font-size: clamp(23px, 6.9vw, 29px); }
+    .hero-h { font-size: clamp(17px, calc((100vw - 48px) * 0.064), 26px); }
     .hero-q { font-size: clamp(24px, 7.6vw, 34px); }
+    .hero-sec { min-height: 0 !important; padding-top: 64px !important; padding-bottom: 64px !important; }
   }
   .brand-sub { display: block; margin-top: 5px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #b7b3ab; line-height: 1.2; }
   .sub-short { display: none; }
@@ -92,14 +94,18 @@
     .sub-full { display: none; }
     .sub-short { display: inline; font-size: 10px; }
   }
-  @media (min-width: 1180px) {
+  @media (min-width: 1024px) {
     .hero-sec { min-height: 0 !important; padding-top: 130px !important; padding-bottom: 130px !important; }
+  }
+  @media (min-width: 601px) and (max-width: 1023px) {
+    .hero-q { font-size: clamp(36px, 5.4vw, 52px); }
+    .hero-h { font-size: clamp(28px, 3.6vw, 36px); }
   }
   .hero-btn { display: block; text-align: center; background: #e3a63a; color: #1d1a2f; padding: 13px 24px; border-radius: 6px; font-weight: 600; font-size: 15px; }
   .hero-btn:hover { background: #edb44c; }
-  @media (min-width: 1180px) {
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 48px; align-items: start; }
-    .hero-card { margin-top: 14px; max-width: none; }
+  @media (min-width: 1024px) {
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 48px; align-items: center; }
+    .hero-card { margin-top: 0; max-width: none; }
   }
   h1, h2, h3 { text-wrap: balance; }
   p { text-wrap: pretty; }
@@ -172,7 +178,7 @@
     <section class="hero-sec" style="min-height: calc(100vh - 99px); display: flex; flex-direction: column; justify-content: center; padding: 60px 64px; box-sizing: border-box; background: #07070a; position: relative;">
       <div class="hero-grid" style="max-width: 1160px; margin: 0 auto; width: 100%; box-sizing: border-box;">
       <div>
-        <h1 class="hero-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.5; letter-spacing: -0.01em;  color: #f2efe9;"><span class="hero-q" style="display: block;">Does your brand tell a story that&#39;s <span style="color: #9277fa;">easy to get, remember, and&nbsp;repeat?</span></span>I'll write you one that&nbsp;is.<br> And the content<br class="mbr"> to help it&nbsp;travel.</h1>
+        <h1 class="hero-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.5; letter-spacing: -0.01em;  color: #f2efe9;"><span class="hero-q" style="display: block;">Does your brand tell a story that&#39;s <span style="color: #9277fa;">easy to get, remember, and&nbsp;repeat?</span></span><span class="hero-a" style="display: block;">If not, I'll write you&nbsp;one&nbsp;that&nbsp;is.</span><span class="hero-a" style="display: block;">And the content to help it&nbsp;travel.</span></h1>
       </div>
       <aside class="hero-card">
         <h2>It all starts with the<br>Narrative&nbsp;Blueprint.</h2>
