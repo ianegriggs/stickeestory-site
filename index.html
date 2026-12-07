@@ -6,17 +6,17 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#07070a">
 <title>Ian Griggs | Creator of the Stickee Story™ Method</title>
-<meta name="description" content="Can someone repeat what your brand solves after hearing it once? Ian Griggs develops a Stickee Story™ for your brand or campaign and writes the content that tells it.">
+<meta name="description" content="Does your brand tell a story that's easy to get, remember, and repeat? Ian Griggs develops a Stickee Story™ for your brand or campaign and writes the content to help it travel.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ian Griggs">
 <meta property="og:title" content="Ian Griggs | Creator of the Stickee Story™ Method">
-<meta property="og:description" content="Can someone repeat what your brand solves after hearing it once? Ian Griggs develops a Stickee Story™ for your brand or campaign and writes the content that tells it.">
+<meta property="og:description" content="Does your brand tell a story that's easy to get, remember, and repeat? Ian Griggs develops a Stickee Story™ for your brand or campaign and writes the content to help it travel.">
 <meta property="og:image" content="https://stickeestory.com/assets/og-image.png">
 <meta property="og:url" content="https://stickeestory.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ian Griggs | Creator of the Stickee Story™ Method">
-<meta name="twitter:description" content="Can someone repeat what your brand solves after hearing it once? Ian Griggs develops a Stickee Story™ for your brand or campaign and writes the content that tells it.">
+<meta name="twitter:description" content="Does your brand tell a story that's easy to get, remember, and repeat? Ian Griggs develops a Stickee Story™ for your brand or campaign and writes the content to help it travel.">
 <meta name="twitter:image" content="https://stickeestory.com/assets/og-image.png">
 <script type="application/ld+json">
 {
@@ -75,7 +75,13 @@
     .card-body { font-size: 16px; }
   }
   .hero-h { font-size: clamp(28px, 2.9vw, 40px); }
-  .hero-q { font-size: clamp(32px, 4.1vw, 58px); }
+  .dbr { display: none; }
+  .mbr { display: none; }
+  @media (max-width: 520px) { .mbr { display: inline; } }
+  .dbr2 { display: none; }
+  @media (min-width: 1180px) { .dbr { display: inline; } }
+  @media (min-width: 1280px) { .dbr2 { display: inline; } }
+  .hero-q { font-size: clamp(32px, 3.9vw, 56px); line-height: 1.4; margin-bottom: clamp(22px, 2.8vw, 40px); }
   @media (max-width: 600px) {
     .hero-h { font-size: clamp(23px, 6.9vw, 29px); }
     .hero-q { font-size: clamp(24px, 7.6vw, 34px); }
@@ -166,7 +172,7 @@
     <section class="hero-sec" style="min-height: calc(100vh - 99px); display: flex; flex-direction: column; justify-content: center; padding: 60px 64px; box-sizing: border-box; background: #07070a; position: relative;">
       <div class="hero-grid" style="max-width: 1160px; margin: 0 auto; width: 100%; box-sizing: border-box;">
       <div>
-        <h1 class="hero-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.4; letter-spacing: -0.01em;  color: #f2efe9;"><span class="hero-q" style="display: block; margin-bottom: 22px;">Can someone repeat<br>what your brand solves<br>after hearing it&nbsp;once?</span>I'll get you there with a&nbsp;<span style="color: #9277fa;">Stickee&nbsp;Story<span class="tm">™</span>.</span></h1>
+        <h1 class="hero-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.5; letter-spacing: -0.01em;  color: #f2efe9;"><span class="hero-q" style="display: block;">Does your brand tell a story that&#39;s <span style="color: #9277fa;">easy to get, remember, and&nbsp;repeat?</span></span>I'll write you one that&nbsp;is.<br> And the content<br class="mbr"> to help it&nbsp;travel.</h1>
       </div>
       <aside class="hero-card">
         <h2>It all starts with the<br>Narrative&nbsp;Blueprint.</h2>
@@ -176,22 +182,22 @@
       </div>
     </section>
 
+    <!-- REFRAME / MARKET POSITION -->
+    <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
+      <div class="grid-2" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: start;">
+        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; line-height: 1.4; max-width: 580px; text-wrap: balance; color: #f2efe9;"><span style="display: block; text-wrap: balance;">Most describe what they do.</span><span style="display: block; text-wrap: balance;">I&nbsp;find the story in what sets you&nbsp;apart.</span></h2>
+        <div style="display: flex; flex-direction: column; gap: 18px; max-width: 480px;">
+          <p class="body" style="margin: 0; ">After more than a decade of explaining complex ideas, from MTV Networks' Spike TV to a global technology alliance, I&nbsp;developed the Stickee Story™ method to help messages get remembered and&nbsp;shared.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- WHAT IS A STICKEE STORY -->
     <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
       <div class="grid-2" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: start;">
         <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; line-height: 1.4; max-width: 580px; text-wrap: balance; color: #f2efe9;">What's a Stickee&nbsp;Story<span class="tm">™</span>?</h2>
         <div style="display: flex; flex-direction: column; gap: 22px; max-width: 520px;">
           <p class="body" style="margin: 0; text-wrap: pretty;">The definition of what makes you different, written simple, concrete, and easy to&nbsp;share. An idea people get the first time. And remember to tell someone&nbsp;else.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- REFRAME / MARKET POSITION -->
-    <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
-      <div class="grid-2" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: start;">
-        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; line-height: 1.4; max-width: 580px; text-wrap: balance; color: #f2efe9;"><span style="display: block; text-wrap: balance;">Most describe what they do.</span><span style="display: block; text-wrap: balance;">I&nbsp;write the story of what sets you&nbsp;apart.</span></h2>
-        <div style="display: flex; flex-direction: column; gap: 18px; max-width: 480px;">
-          <p class="body" style="margin: 0; ">After more than a decade of explaining complex ideas, from MTV Networks' Spike TV to a global technology alliance, I&nbsp;developed the Stickee Story™ method to help messages get remembered and&nbsp;shared.</p>
         </div>
       </div>
     </section>
