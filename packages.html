@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07070a">
+<title>Packages and Pricing | Ian Griggs</title>
+<meta name="description" content="Narrative Blueprint, Content Strategy, and finished assets: what each package includes and costs, up front. Every one starts with a call.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ian Griggs">
+<meta property="og:title" content="Packages and Pricing | Ian Griggs">
+<meta property="og:description" content="Narrative Blueprint, Content Strategy, and finished assets: what each package includes and costs, up front. Every one starts with a call.">
+<meta property="og:image" content="https://stickeestory.com/assets/og-packages.png">
+<meta property="og:url" content="https://stickeestory.com/packages.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Packages and Pricing | Ian Griggs">
+<meta name="twitter:description" content="Narrative Blueprint, Content Strategy, and finished assets: what each package includes and costs, up front. Every one starts with a call.">
+<meta name="twitter:image" content="https://stickeestory.com/assets/og-packages.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Ian Griggs",
+  "alternateName": "Stickee Story",
+  "url": "https://stickeestory.com/packages.html",
+  "email": "hello@stickeestory.com",
+  "areaServed": "Worldwide",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Packages",
+    "itemListElement": [
+      { "@type": "Offer", "name": "Narrative Blueprint", "price": "2500", "priceCurrency": "USD", "description": "An intake call, a brand audit and competitor review, three original story concepts, a call to choose one, and a full Narrative Blueprint with content pillar recommendations." },
+      { "@type": "Offer", "name": "Blueprint + Content Strategy", "price": "4000", "priceCurrency": "USD", "description": "Everything in the Narrative Blueprint package, plus a strategy call about your audience and existing channels, and a Content Strategy built around it." },
+      { "@type": "Offer", "name": "Blueprint + Strategy + Assets", "price": "6500", "priceCurrency": "USD", "description": "Everything in the Blueprint + Content Strategy package, plus three finished assets chosen with you." }
+    ]
+  }
+}
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;800;900&display=swap">
+<style>
+
+  body { margin: 0; background: #07070a; }
+  a { text-decoration: none; }
+  .nav-link { color: #b7b3ab; font-size: 14px; font-weight: 500; transition: color .15s ease; white-space: nowrap; }
+  .nav-link:hover { color: #f2efe9; }
+  .site-header { display: flex; align-items: center; justify-content: space-between; padding: 24px 64px; flex-wrap: wrap; row-gap: 14px; column-gap: 24px; }
+  .site-nav { display: flex; gap: 30px; align-items: center; flex-wrap: wrap; row-gap: 12px; }
+  .cta-pill { white-space: nowrap; }
+  .hamburger-btn { display: none; background: none; border: 1px solid #3a3a42; border-radius: 8px; width: 40px; height: 40px; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; }
+  .mobile-menu { display: none; flex-direction: column; padding: 4px 24px 18px; background: #07070a; border-bottom: 1px solid #2a2a30; position: fixed; top: 83px; left: 0; right: 0; z-index: 9; }
+  .mobile-menu.open { display: flex; }
+  .mobile-link { color: #b7b3ab; font-size: 16px; font-weight: 500; padding: 13px 0; border-bottom: 1px solid #2a2a30; }
+  .mobile-link:hover { color: #f2efe9; }
+  @media (max-width: 720px) {
+    .site-header { padding: 18px 24px; }
+    .site-nav { display: none; }
+    .hamburger-btn { display: flex; }
+  }
+  @media (max-width: 420px) {
+    .site-header { padding: 16px 18px; }
+  }
+  .foot-link { color: #b7b3ab; font-size: 14px; }
+  .foot-link:hover { color: #f2efe9; }
+  .kicker-pill { max-width: 100%; box-sizing: border-box; }
+  h1, h2, h3 { text-wrap: balance; }
+  .brand-sub { display: block; margin-top: 5px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #b7b3ab; line-height: 1.2; }
+  .sub-short { display: none; }
+  @media (max-width: 720px) {
+    .sub-full { display: none; }
+    .sub-short { display: inline; font-size: 10px; }
+  }
+  .body { font-size: 16px; line-height: 1.75; color: #d0ccc4; }
+  .card-body { font-size: 14px; line-height: 1.65; color: #d0ccc4; }
+  .faq-q { font-size: 17px; }
+  @media (min-width: 900px) {
+    .body { font-size: 20px; line-height: 1.65; }
+    .card-body { font-size: 16px; }
+    .faq-q { font-size: 22px; }
+  }
+  p { text-wrap: pretty; }
+  [style*="text-align: center"] p { text-wrap: balance; }
+  .svc-card p, .svc-row p { text-wrap: balance; }
+  .kicker-pill span:last-child { white-space: normal; line-height: 1.5; }
+  @media (max-width: 780px) {
+    .grid-4 { grid-template-columns: repeat(1, minmax(0, 1fr)) !important; }
+  }
+  @media (max-width: 720px) {
+    .grid-2, .grid-4 { grid-template-columns: minmax(0, 1fr) !important; gap: 28px !important; }
+    main > section { padding-left: 24px !important; padding-right: 24px !important; }
+    .panel { padding: 34px 26px !important; }
+    .svc-row { grid-template-columns: minmax(0, 1fr) !important; gap: 16px !important; padding: 28px 24px !important; }
+    .contact-card { padding: 28px 22px !important; }
+    .site-footer { padding: 44px 24px !important; }
+    .page-h1 { font-size: 33px !important; }
+    .cta-dark { padding: 80px 24px !important; }
+  }
+
+
+  .field-input { width: 100%; box-sizing: border-box; background: #07070a; border: 1px solid #3a3a42; border-radius: 10px; padding: 14px 16px; color: #f2efe9; font-family: 'Inter', sans-serif; font-size: 15px; }
+  .field-input:focus { outline: none; border-color: #7a5cf5; }
+  .field-label { display: block; font-size: 13px; color: #9a968e; margin-bottom: 8px; }
+
+
+  /* dark mode polish */
+  :root { color-scheme: dark; }
+  html { background: #07070a; }
+  body { background: #07070a; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  ::selection { background: #5b3dc7; color: #ffffff; }
+  a, button { transition: color .15s ease, border-color .15s ease, background-color .15s ease, opacity .15s ease; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #e3a63a; outline-offset: 3px; }
+  .svc-card:hover { border-color: #7a5cf5; }
+
+  .tm { font-size: max(.45em, 11px); line-height: 0; vertical-align: .8em; margin-left: -3px; }
+  .h1-sub { display: block; }
+  @media (min-width: 900px) { .h1-sub { white-space: nowrap; } }
+  .tier { transition: border-color .15s ease; }
+  .tier:hover { border-color: #5b3dc7; }
+  @media (min-width: 781px) { .tier-h { min-height: 62px; } }
+  .tier ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
+  .step-row { border-top: 1px solid #2a2a30; padding: 22px 0; }
+  .step-row:last-child { border-bottom: 1px solid #2a2a30; }
+  .btn-gold { display: inline-block; background: #e3a63a; color: #1d1a2f; padding: 14px 26px; border-radius: 6px; font-weight: 600; font-size: 15px; border: none; cursor: pointer; }
+  @media (max-width: 720px) {
+    .tier { padding: 30px 24px !important; }
+    .price { font-size: 38px !important; }
+  }
+</style>
+</head>
+
+<body>
+<div style="width: 100%; min-height: 100vh; background: #07070a; color: #f2efe9; font-family: 'Inter', sans-serif; display: flex; flex-direction: column;">
+
+  <header class="site-header" style="position: sticky; top: 0; z-index: 10; background: rgba(7,7,10,0.88); backdrop-filter: blur(10px); border-bottom: 1px solid #2a2a30;">
+    <a href="index.html" class="brand" style="display: flex; flex-direction: column; align-items: flex-start; white-space: nowrap;">
+      <span style="display: flex; align-items: baseline;">
+            <span style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 800; letter-spacing: 0.01em; color: #ffffff;">IAN</span><span style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 800; letter-spacing: 0.01em; color: #ffffff; margin-left: 8px;">GRIGGS</span>
+      </span>
+      <span class="brand-sub"><span class="sub-full">Strategic Storytelling &amp; Content Creation</span><span class="sub-short">Strategic Storytelling</span></span>
+    </a>
+    <nav class="site-nav">
+      <a class="nav-link" href="philosophy.html">Philosophy</a>
+      <a class="nav-link" href="services.html" style="color: #e3a63a;">Services</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="work.html">Portfolio</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" id="iconClose" style="display: none;"><path d="M4 4L16 16M16 4L4 16" stroke="#f2efe9" stroke-width="2" stroke-linecap="round"></path></svg>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" id="iconOpen"><path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="#f2efe9" stroke-width="2" stroke-linecap="round"></path></svg>
+    </button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+      <a class="mobile-link" href="philosophy.html">Philosophy</a>
+      <a class="mobile-link" href="services.html">Services</a>
+      <a class="mobile-link" href="about.html">About</a>
+      <a class="mobile-link" href="work.html">Portfolio</a>
+      <a class="mobile-link" href="contact.html">Contact</a>
+  </div>
+
+  <main style="flex-grow: 1;">
+
+    <section style="padding: 110px 64px 60px; background: #07070a;">
+      <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+        <h1 class="page-h1" style="margin: 0 auto; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 43px; line-height: 1.4; max-width: 1040px; color: #f2efe9;">Let's build your Stickee&nbsp;Story<span class="tm">™</span> together.<span class="h1-sub" style="color: #9277fa;">Start with the Blueprint. Go as far as you&nbsp;like.</span></h1>
+        <p class="body" style="margin: 24px auto 0; max-width: 680px;">For businesses and marketing teams that need a story people understand, remember, and pass&nbsp;along.</p>
+        <p class="body" style="margin: 16px auto 0; max-width: 680px;">Three packages, each building on the one before. You work with me directly at every stage, and you can see what you get before we begin.</p>
+      </div>
+    </section>
+
+    <section style="padding: 30px 64px 40px;">
+      <div class="grid-4" style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch;">
+
+        <div class="tier svc-card" style="background: #121216; border: 1px solid #2a2a30; border-radius: 18px; padding: 36px 32px; display: flex; flex-direction: column; gap: 18px;">
+          <h2 class="tier-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; line-height: 1.3; color: #f2efe9;">Narrative Blueprint</h2>
+          <div>
+            <div class="price" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; color: #9277fa;">$2,500</div>
+            <div class="card-body" style="margin-top: 6px; color: #b7b3ab;">14 days from your intake call</div>
+          </div>
+          <p class="card-body" style="margin: 0; color: #f2efe9; font-weight: 600;">Your original Stickee&nbsp;Story<span class="tm">™</span>, developed with you.</p>
+          <ul class="card-body">
+              <li>An intake call</li>
+              <li>A brand audit and a review of the competitive landscape</li>
+              <li>Three original story concepts, each with the story, the reasoning behind it, and a one-line <a href="services.html#told-over-coffee" style="color: #e3a63a; text-decoration: underline; text-underline-offset: 3px;">Told Over Coffee</a> version</li>
+              <li>A call to talk them through and choose one</li>
+              <li>Your full Narrative Blueprint, with content pillar recommendations</li>
+          </ul>
+          <p class="card-body" style="margin: 0; color: #b7b3ab;">One round of revisions on the Blueprint.</p>
+          <p style="margin: auto 0 0; padding-top: 10px;"><a class="btn-gold" href="#start" data-pick="Narrative Blueprint">Book a call</a></p>
+        </div>
+
+        <div class="tier svc-card" style="background: #121216; border: 1px solid #2a2a30; border-radius: 18px; padding: 36px 32px; display: flex; flex-direction: column; gap: 18px;">
+          <h2 class="tier-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; line-height: 1.3; color: #f2efe9;">Blueprint + Content Strategy</h2>
+          <div>
+            <div class="price" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; color: #9277fa;">$4,000</div>
+            <div class="card-body" style="margin-top: 6px; color: #b7b3ab;">21 days from your intake call</div>
+          </div>
+          <p class="card-body" style="margin: 0; color: #f2efe9; font-weight: 600;">Everything in the Narrative Blueprint, plus a plan for reaching your audience.</p>
+          <ul class="card-body">
+              <li>A second call about who you need to reach and what you already have: your email list, social following, team, and existing content</li>
+              <li>A Content Strategy built around all of it</li>
+          </ul>
+          <p class="card-body" style="margin: 0;">A large list changes the plan, and so does having none, so you help shape this step.</p><p class="card-body" style="margin: 0; color: #b7b3ab;">One round of revisions on each deliverable.</p>
+          <p style="margin: auto 0 0; padding-top: 10px;"><a class="btn-gold" href="#start" data-pick="Blueprint + Content Strategy">Book a call</a></p>
+        </div>
+
+        <div class="tier svc-card" style="background: #121216; border: 1px solid #2a2a30; border-radius: 18px; padding: 36px 32px; display: flex; flex-direction: column; gap: 18px;">
+          <h2 class="tier-h" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; line-height: 1.3; color: #f2efe9;">Blueprint + Strategy + Assets</h2>
+          <div>
+            <div class="price" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; color: #9277fa;">$6,500</div>
+            <div class="card-body" style="margin-top: 6px; color: #b7b3ab;">28 days from your intake call</div>
+          </div>
+          <p class="card-body" style="margin: 0; color: #f2efe9; font-weight: 600;">Everything in Blueprint + Content Strategy, plus three finished assets.</p>
+          <ul class="card-body">
+              <li>Three assets, chosen with you on the strategy call and written to your approved story</li>
+              <li>Choose from a thought leadership article (up to 1,100 words), an email sequence (up to three emails), a social post series (three posts), web page copy (one page), an ad set (one platform), a press release, or a short-form video script</li>
+          </ul>
+          <p class="card-body" style="margin: 0;">Larger or additional assets are quoted separately.</p><p class="card-body" style="margin: 0; color: #b7b3ab;">One round of revisions on each deliverable.</p>
+          <p style="margin: auto 0 0; padding-top: 10px;"><a class="btn-gold" href="#start" data-pick="Blueprint + Strategy + Assets">Book a call</a></p>
+        </div>
+      </div>
+      <div style="max-width: 1160px; margin: 32px auto 0; text-align: center;">
+        <p class="card-body" style="margin: 0; color: #b7b3ab;">Delivery days start when we finish the intake call. Every deliverable includes one round of revisions.</p>
+        <p style="margin: 28px 0 0;"><a href="assets/uploads/sumo-logic-narrative-blueprint-demo.pdf" target="_blank" rel="noopener" class="btn-gold">See a sample Narrative Blueprint&nbsp;&rarr;</a></p>
+        <p class="body" style="margin: 22px 0 0;">Not ready to talk yet? <a href="contact.html" style="color: #e3a63a; font-weight: 600;">Try a free Narrative Kickstart first.</a></p>
+      </div>
+    </section>
+
+    <section style="padding: 90px 64px; border-top: 1px solid #2a2a30;">
+      <div style="max-width: 860px; margin: 0 auto;">
+        <h2 style="margin: 0 0 12px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 33px; line-height: 1.3; color: #f2efe9;">How it works.</h2>
+        <p class="body" style="margin: 0 0 36px; max-width: 680px;">The steps are the same in every package. A higher package adds steps to the end.</p>
+        <div>
+
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">The intake call.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">We talk through your brand, your audience, and your goals. Your delivery days start when this call ends.</p>
+          </div>
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">The audit.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">I look at how your brand presents itself today and at the competitive landscape around it.</p>
+          </div>
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">Three story concepts.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">Each one arrives with its story, the reasoning behind it, and a one-line version written to be easy to retell.</p>
+          </div>
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">Your pick.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">We talk the concepts through and you choose one.</p>
+          </div>
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">Your Narrative Blueprint.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">I build the concept you chose into a complete Blueprint, with content pillar recommendations.</p>
+          </div>
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">The strategy call and your Content Strategy.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">In Blueprint + Content Strategy and above, we talk about who you need to reach and what you already have, and I build the plan around it.</p>
+          </div>
+          <div class="step-row">
+            <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; color: #f2efe9;">Your finished assets.</h3>
+            <p class="body" style="margin: 0; max-width: 700px;">In Blueprint + Strategy + Assets, I write the three assets we chose together, in your approved story.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" style="padding: 100px 64px 110px; border-top: 1px solid #2a2a30;">
+      <div class="grid-2" style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 72px;">
+
+        <div>
+          <h2 style="margin: 0 0 20px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 37px; line-height: 1.4; color: #f2efe9;">Book a&nbsp;call.</h2>
+          <p class="body" style="margin: 0 0 20px;">Tell me a little about your brand and which package interests you. I'll reply within two business days to set up a time to&nbsp;talk.</p>
+          <p class="body" style="margin: 0;">We'll talk through what you need before you decide&nbsp;anything.</p>
+        </div>
+
+        <div class="contact-card" id="contactConfirm" style="display: none; border: 1px solid #2a2a30; border-radius: 20px; padding: 56px; background: #121216; flex-direction: column; gap: 12px; justify-content: center; min-height: 360px;">
+          <span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; color: #e3a63a;">Got it.</span>
+          <p class="body" id="contactConfirmText" style="margin: 0;">Thanks for reaching out. I'll reply within two business&nbsp;days.</p>
+        </div>
+        <form class="contact-card" id="contactForm" name="project-inquiry" method="POST" data-netlify="true" netlify-honeypot="bb-field" style="border: 1px solid #2a2a30; border-radius: 20px; padding: 40px; background: #121216; display: flex; flex-direction: column; gap: 22px;">
+          <input type="hidden" name="form-name" value="project-inquiry">
+          <p style="display: none;">
+            <label>Leave this field&nbsp;blank: <input name="bb-field"></label>
+          </p>
+          <div>
+            <label class="field-label" for="cf-name">Name <span style="color: #e3a63a;">*</span></label>
+            <input class="field-input" type="text" id="cf-name" name="name" placeholder="First and last name" required>
+          </div>
+          <div>
+            <label class="field-label" for="cf-email">Email <span style="color: #e3a63a;">*</span></label>
+            <input class="field-input" type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label class="field-label" for="cf-company">Company or organization <span style="color: #e3a63a;">*</span></label>
+            <input class="field-input" type="text" id="cf-company" name="company" placeholder="Your organization" required>
+          </div>
+          <div>
+            <label class="field-label" for="cf-website">Website <span style="color: #8d8982; font-weight: 400;">(optional)</span></label>
+            <input class="field-input" type="text" id="cf-website" name="website" placeholder="https://example.com">
+          </div>
+          <fieldset style="border: 0; padding: 0; margin: 0; min-width: 0;">
+            <legend class="field-label" style="padding: 0;">Which package interests you? <span style="color: #e3a63a;">*</span></legend>
+            <label style="display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 15px; line-height: 1.5; color: #d0ccc4; cursor: pointer;"><input type="radio" name="interest" value="Narrative Blueprint" required style="accent-color: #e3a63a; margin: 0;"> Narrative Blueprint</label>
+            <label style="display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 15px; line-height: 1.5; color: #d0ccc4; cursor: pointer;"><input type="radio" name="interest" value="Blueprint + Content Strategy" style="accent-color: #e3a63a; margin: 0;"> Blueprint + Content Strategy</label>
+            <label style="display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 15px; line-height: 1.5; color: #d0ccc4; cursor: pointer;"><input type="radio" name="interest" value="Blueprint + Strategy + Assets" style="accent-color: #e3a63a; margin: 0;"> Blueprint + Strategy + Assets</label>
+            <label style="display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 15px; line-height: 1.5; color: #d0ccc4; cursor: pointer;"><input type="radio" name="interest" value="Not sure yet" style="accent-color: #e3a63a; margin: 0;"> Not sure yet, let's talk</label>
+          </fieldset>
+          <div>
+            <label class="field-label" for="cf-message">What are you working on? <span style="color: #e3a63a;">*</span></label>
+            <textarea class="field-input" id="cf-message" name="message" rows="4" placeholder="What you're launching, what isn't landing, or what you want people to understand about your brand." required></textarea>
+          </div>
+          <button type="submit" style="background: #e3a63a; color: #1d1a2f; padding: 15px 30px; border-radius: 6px; font-weight: 600; font-size: 15px; border: none; cursor: pointer; align-self: flex-start;">Send</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" style="padding: 56px 64px; border-top: 1px solid #2a2a30; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 32px;">
+    <div style="max-width: 320px;">
+      <div style="display: flex; align-items: baseline; gap: 0;">
+        <span style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 20px; letter-spacing: 0.01em; color: #ffffff;">IAN</span><span style="font-family: 'Playfair Display', serif; font-weight: 800; font-size: 20px; letter-spacing: 0.01em; color: #ffffff; margin-left: 7px;">GRIGGS</span>
+      </div>
+      <div style="color: #b7b3ab; font-size: 14px; margin-top: 10px; line-height: 1.6;">Creator of the Stickee Story™ method. I develop the concept, the content strategy to launch it, and the assets that tell it.</div>
+    </div>
+    <div style="display: flex; gap: 64px; flex-wrap: wrap;">
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="color: #8d8982; font-size: 13px; font-weight: 600; margin-bottom: 4px;">Site</span>
+        <a class="foot-link" href="philosophy.html">Philosophy</a>
+        <a class="foot-link" href="services.html">Services</a>
+        <a class="foot-link" href="about.html">About</a>
+        <a class="foot-link" href="work.html">Portfolio</a>
+        <a class="foot-link" href="contact.html">Contact</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="color: #8d8982; font-size: 13px; font-weight: 600; margin-bottom: 4px;">Contact</span>
+        <a class="foot-link" href="mailto:hello@stickeestory.com">hello@stickeestory.com</a>
+        <a href="https://www.linkedin.com/in/griggsian/" target="_blank" rel="noopener noreferrer" aria-label="Ian Griggs on LinkedIn" style="display: inline-flex; align-items: center; margin-top: 4px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#9a968e" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 10px;">
+      <div style="color: #8d8982; font-size: 13px;">© 2026 Ian Griggs. All rights reserved.</div>
+      <a class="foot-link" href="privacy.html" style="font-size: 13px;">Privacy Policy</a>
+    </div>
+  </footer>
+
+</div>
+<script src="script.js"></script>
+<script>
+  (function () {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-pick]');
+      if (!a) return;
+      var v = a.getAttribute('data-pick');
+      var r = document.querySelector('input[name="interest"][value="' + v + '"]');
+      if (r) r.checked = true;
+    });
+  })();
+</script>
+</body>
+</html>
